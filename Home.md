@@ -9,30 +9,30 @@ Basically, we'll do a simple question-answer social media platform. Hopefully on
 1. New account creation, log in, log out, and guest/demo login
     Users can sign up, log in, and log out.
     Users can use a demo log in to try the site.
-    Users can't use certain features without logging in (like fauxquestion and fauxUpVoting posts).
-    Logged in users are directed to their profile page which displays their fauxquestion.
-    Logged out users are directed to a page displaying several recent fauxQuestions.
+    Users can't use certain features without logging in (like question and UpVoting posts).
+    Logged in users are directed to their profile page which displays their question.
+    Logged out users are directed to a page displaying several recent Questions.
 
 2. Hosting on Heroku
 
-3. FauxQuestion
-    Logged in users can post fauxQuestions.
-    Logged in users can edit and delete their own fauxQuestions.
-    All users can view a sampling of the most recent fauxQuestions.
+3. Question
+    Logged in users can post Questions.
+    Logged in users can edit and delete their own Questions.
+    All users can view a sampling of the most recent Questions.
 
-4. FauxAnswers
-    Logged in users can post fauxAnswers on fauxQuestions.
-    Logged in users can edit and delete their own fauxAnswers.
-    All users can view fauxAnswers on fauxQuestions.
+4. Answers
+    Logged in users can post Answers on Questions.
+    Logged in users can edit and delete their own Answers.
+    All users can view Answers on Questions.
 
-5. FauxUpvote for FauxAnswers
-    Logged in users can fauxUpvote fauxQuestions and fauxAnswers.
-    Logged in users can remove their own fauxUpvote from fauxQuestions and fauxAnswers.
-    All users can see how many users have fauxUpvoted a fauxQuestions or fauxAnswer.
+5. Upvote for Answers
+    Logged in users can Upvote Questions and Answers.
+    Logged in users can remove their own Upvote from Questions and Answers.
+    All users can see how many users have Upvoted a Questions or Answer.
 
-6. FauxTags
-    Logged in users can add fauxtags to their fauxQuestions.
-    All users can click on fauxtags to view a list of recent fauxQuestions that contain that fauxtag.
+6. Tags
+    Logged in users can add tags to their Questions.
+    All users can click on tags to view a list of recent Questions that contain that tag.
 
 7. Production README
     Brief explanation of what the app is and does.
@@ -45,5 +45,5 @@ Basically, we'll do a simple question-answer social media platform. Hopefully on
     Code snippets to highlight the best code
 
 8. Bonus Features
-    Display a list of recent commonly used fauxtags.
-    Users can search for other users to view all of their fauxQuestions.
+    Display a list of recent commonly used tags.
+    Users can search for other users to view all of their Questions.
