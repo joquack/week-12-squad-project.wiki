@@ -1,5 +1,5 @@
 How to effectively use and integrate the API.
-## Home
+# Home
 
 Splash Landing Page
 
