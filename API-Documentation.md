@@ -17,7 +17,7 @@ Links to login and signup
 
 # Login
 
-Used to register an individual
+Used to login an individual
 
 **URL** : `/login`
 
