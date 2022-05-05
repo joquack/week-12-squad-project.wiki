@@ -4,39 +4,52 @@
 ## /login
 ### Log in page
 This page displays a log in form
-
-*** GET /login**
-*** POST /login**
+* **GET /login**
+* **POST /login**
 ***
-/signup
+
+## /signup
+### Sign up page
 This page displays a signup form.
-
-Sign up page
-GET /signup
-POST /signup
-/
-This page displays the ten most recent FauxTweets and their FauxLikes, as well as a navigation bar with login/signup or logout buttons. Each FauxTweet has an update and delete button if it belongs to the currently logged in user. Logged in users can FauxLike the FauxTweets on this page.
-
-GET /
-POST /fauxtweets/:id/fauxlikes
-DELETE /fauxtweets/:id/fauxlikes
-/fauxtweets
-This page displays a form with which a logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
-
-POST /fauxtweets
-/fauxtweets/:id
-This page displays individual FauxTweets wit
-***
-h associated FauxComments and FauxLikes
-, as well as a navigation bar with login/signup or logout buttons. If the logged in
- user owns the FauxTweet, this page also displays an update and delete button. Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments. The logged in owners of those FauxComments can update or delete them.
-
-GET /fauxtweets/:id
-POST /fauxtweets/:id/fauxlikes
-DELETE /fauxtweets/:id/fauxlikes
-POST /fauxtweets/:id/fauxcomments
-DELETE /fauxtweets/:id/fauxcomments
+* **GET /signup**
+* **POST /signup**
 
 ***
 
+## /
+### Homepage
+This page displays the logo, as well as a navigation bar with login/signup or logout buttons. 
+
+* **GET /**
+
 ***
+
+## /questions
+### Questions Page
+This page displays all posted questions. There is a button to add a new question. Logged-in users have the option to delete and edit posts they have created.
+* **GET /questions**
+
+***
+
+## /questions/:id
+### Individual Questions Page
+This page displays individual questions with their associated answers. The owner of the question has the option to edit or delete the question.
+* **GET /questions/:id**
+* **PUT /questions/:id**
+* **DELETE /questions/:id**
+
+***
+
+## /questions/new-question
+### New Question Form
+This page displays a form for a logged-in user to post a question.
+* **GET /questions/new-question
+* **PUT /questions/new-question
+
+***
+
+## /questions/:id/new-answer
+### New Answer Form
+This page displays a form for a logged-in user to post an answer to a specific question.
+* **GET /questions/:id/new-answer
+* **PUT /questions/:id/new-answer
