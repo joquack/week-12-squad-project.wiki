@@ -43,13 +43,13 @@ This page displays individual questions with their associated answers. The owner
 ## /questions/new-question
 ### New Question Form
 This page displays a form for a logged-in user to post a question.
-* **GET /questions/new-question
-* **PUT /questions/new-question
+* **GET /questions/new-question**
+* **PUT /questions/new-question**
 
 ***
 
 ## /questions/:id/new-answer
 ### New Answer Form
 This page displays a form for a logged-in user to post an answer to a specific question.
-* **GET /questions/:id/new-answer
-* **PUT /questions/:id/new-answer
+* **GET /questions/:id/new-answer**
+* **PUT /questions/:id/new-answer**
