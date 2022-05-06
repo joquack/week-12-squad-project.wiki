@@ -1,26 +1,30 @@
 ## Replace default README File
 **User Story**
 As a Project Manager, I want to see a completed Readme file so that I can understand more about your project. 
-## Acceptance Criteria
+
+### Acceptance Criteria
 > •	Readme located at the root of your project has been updated with info from the wiki.  
 See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example. 
 
 ## Replace default favicon File
 **User Story**
 As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs. 
-**Acceptance Criteria**
+
+### Acceptance Criteria
 > •	Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator 
 
 ## Deploy for the first time
 **User Story**
-As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently. 
-## Acceptance Criteria
+As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently.
+ 
+### Acceptance Criteria
 > •	The cloned starter app has been deployed to Heroku.
 
 ## Create About Links on the Home Page
 **User Story**
 As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project. 
-## Acceptance Criteria
+
+### Acceptance Criteria
 > •	Links to your LinkedIn and GitHub profiles should appear on the homepage of your application 
 
 
@@ -28,7 +32,7 @@ As a Developer, I want to display links to my GitHub and LinkedIn profiles so th
 **User Story**
 > •	As a (potential) user, I want to quickly learn/be reminded what the site is about and be excited about using it... so that I use it.
 
-### Acceptance Criteria:
+### Acceptance Criteria
 > •	There should be a content section that explains/shows/illustrates what the site is about <br>
 > •	There should be a content section that vibes with the why/purpose and attitude of the site <br><br>
 
@@ -58,7 +62,8 @@ As a Developer, I want to display links to my GitHub and LinkedIn profiles so th
 ***Error handling Complete***
 **User Story**
 As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application. 
-**Acceptance Criteria**
+
+### Acceptance Criteria
 > •	(Log In) If the username/password combination is wrong, or the user does not exist the login fails. 
 > •	(Log In) A message is displayed to the end user indicating which fields are invalid. 
 > •	(Sign Up) If the username/email already exists, the signup form fails
@@ -68,7 +73,8 @@ As a Developer, I want to validate the LogIn/Signup forms being submitted so my 
 ***Logout Functionality Complete***
 **User Story**
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
-**Acceptance Criteria**
+
+### Acceptance Criteria
 - [ ] A link/button appears in the navigation for Log Out (only when logged in)
 - [ ] When clicking this button/link the session ends and the user is logged out. 
 - [ ] When refreshing the page or traveling to other pages the user does not appear to be logged in 
