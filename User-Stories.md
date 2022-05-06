@@ -5,6 +5,9 @@ As a Project Manager, I want to see a completed Readme file so that I can unders
 ### Acceptance Criteria
 > •	Readme located at the root of your project has been updated with info from the wiki.  
 See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example. 
+<br>
+<br>
+<br>
 
 ## Replace default favicon File
 **User Story**
@@ -12,6 +15,9 @@ As a Project Manager, I want to see an updated favicon so that I can easily iden
 
 ### Acceptance Criteria
 > •	Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator 
+<br>
+<br>
+<br>
 
 ## Deploy for the first time
 **User Story**
@@ -19,6 +25,9 @@ As a Developer, I want to deploy my starter app to Heroku so that I can make sur
  
 ### Acceptance Criteria
 > •	The cloned starter app has been deployed to Heroku.
+<br>
+<br>
+<br>
 
 ## Create About Links on the Home Page
 **User Story**
@@ -26,7 +35,9 @@ As a Developer, I want to display links to my GitHub and LinkedIn profiles so th
 
 ### Acceptance Criteria
 > •	Links to your LinkedIn and GitHub profiles should appear on the homepage of your application 
-
+<br>
+<br>
+<br>
 
 ## Splash Page
 **User Story**
@@ -35,7 +46,9 @@ As a Developer, I want to display links to my GitHub and LinkedIn profiles so th
 ### Acceptance Criteria
 > •	There should be a content section that explains/shows/illustrates what the site is about <br>
 > •	There should be a content section that vibes with the why/purpose and attitude of the site <br><br>
-
+<br>
+<br>
+<br>
 
 ## Users
 
@@ -79,7 +92,9 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 - [ ] When clicking this button/link the session ends and the user is logged out. 
 - [ ] When refreshing the page or traveling to other pages the user does not appear to be logged in 
 - [ ] The logged out user can log in with a separate account without issue. 
-
+<br>
+<br>
+<br>
 
 ## Question Posts
 
@@ -112,7 +127,9 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 > •	If there are submission errors, display those errors to user<br>
 > •	A button should reveal an edit form with clear labels<br>
 > •	A user should be able to cancel their edit<br><br>
-
+<br>
+<br>
+<br>
 
 
 ## Answers Posts
@@ -156,4 +173,15 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 > •	Should only be able to delete the post if the logged in user owns the post <br>
 > •	Moderators should be able to delete any post <br>
 > •	Display a confirmation before deleting post with a cancel button <br><br>
+<br>
+<br>
+<br>
 
+### Delete
+**User Story**
+•	As a logged in user, I can delete my own answer posts... so that I can remove my own content if I decide I'd like to
+
+### Acceptance Criteria:
+> •	Should only be able to delete the post if the logged in user owns the post <br>
+> •	Moderators should be able to delete any post <br>
+> •	Display a confirmation before deleting post with a cancel button <br><br>
