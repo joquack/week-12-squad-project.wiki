@@ -33,7 +33,7 @@
 |column name | data type | details|
 |------------|-----------|--------|
 |id | integer | not null, primary key|
-|vote | integer
+|vote | boolean
 |answerId | integer | not null, foreign key|
 |userId | integer | not null, foreign key|
 * `answerId` references `answers` table
