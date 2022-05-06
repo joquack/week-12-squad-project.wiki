@@ -177,11 +177,25 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 <br>
 <br>
 
-### Delete
+## Upvoting / Downvoting Answers
 **User Story**
-•	As a logged in user, I can delete my own answer posts... so that I can remove my own content if I decide I'd like to
+•	As a logged in user, I would like to upvote and downvote answer posts as way of engaging/participating in the learning community by sharing what I found helpful.
 
 ### Acceptance Criteria:
-> •	Should only be able to delete the post if the logged in user owns the post <br>
-> •	Moderators should be able to delete any post <br>
-> •	Display a confirmation before deleting post with a cancel button <br><br>
+> •	Should have a distinctly displayed button for each (upvote and downvote) adjacent to each answer post.<br>
+> •	A single user should be able to upvote or downvote a single answer post one time only.<br>
+> •	Once a button is click that should be distinctly display to the user.
+> •	A single user should be able to retract a upvote or downvote already given by clicking the same button again.<br>
+> •	Should display answers in order of popularity (measured by upvotes) in a dynamic way so that as soon as an upvote is given that immediate change in popularity can be seen.<br><br>
+<br>
+<br>
+<br>
+
+## Tags  (Bonus)
+**User Story**
+•	As a logged in user, I would like to search and label questions by tag (type/category) so that I can more directly find and enable others to find relevant content.
+
+### Acceptance Criteria:
+> •	Should be to filter/ display questions according to tag<br>
+> •	Should be able to set/attach multiple tags when creating a question post<br>
+> •	Should be able to edit/delete tags when editing question posts (see question post user story)<br><br>
