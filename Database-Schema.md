@@ -34,6 +34,7 @@
 |questionId | integer | not null, foreign key|
 |body | text | not null|
 |userId | integer | not null, foreign key|
+|createdAt | datetime | not null |
 * `questionId` references `questions` table
 * `userId` references `users` table
 
