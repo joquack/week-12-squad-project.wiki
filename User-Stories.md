@@ -1,32 +1,32 @@
 ## Replace default README File
 **User Story**
 As a Project Manager, I want to see a completed Readme file so that I can understand more about your project. 
-**Acceptance Criteria**
-- [ ] Readme located at the root of your project has been updated with info from the wiki.  
+## Acceptance Criteria
+> •	Readme located at the root of your project has been updated with info from the wiki.  
 See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example. 
 
-***Replace default favicon File***
+## Replace default favicon File
 **User Story**
 As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs. 
 **Acceptance Criteria**
-- [ ] Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator 
+> •	Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator 
 
-***Deploy for the first time***
+## Deploy for the first time
 **User Story**
 As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently. 
-**Acceptance Criteria**
-- [ ] The cloned starter app has been deployed to Heroku.
+## Acceptance Criteria
+> •	The cloned starter app has been deployed to Heroku.
 
-***Create About Links on the Home Page***
+## Create About Links on the Home Page
 **User Story**
 As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project. 
-**Acceptance Criteria**
-- [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your application 
+## Acceptance Criteria
+> •	Links to your LinkedIn and GitHub profiles should appear on the homepage of your application 
 
 
 ## Splash Page
 **User Story**
-• As a (potential) user, I want to quickly learn/be reminded what the site is about and be excited about using it... so that I use it.
+> •	As a (potential) user, I want to quickly learn/be reminded what the site is about and be excited about using it... so that I use it.
 
 ### Acceptance Criteria:
 > •	There should be a content section that explains/shows/illustrates what the site is about <br>
@@ -59,10 +59,10 @@ As a Developer, I want to display links to my GitHub and LinkedIn profiles so th
 **User Story**
 As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application. 
 **Acceptance Criteria**
-- [ ] (Log In) If the username/password combination is wrong, or the user does not exist the login fails. 
-- [ ] (Log In) A message is displayed to the end user indicating which fields are invalid. 
-- [ ] (Sign Up) If the username/email already exists, the signup form fails
-- [ ] (Sign Up) A message is displayed to the end user indicating which fields are invalid. 
+> •	(Log In) If the username/password combination is wrong, or the user does not exist the login fails. 
+> •	(Log In) A message is displayed to the end user indicating which fields are invalid. 
+> •	(Sign Up) If the username/email already exists, the signup form fails
+> •	(Sign Up) A message is displayed to the end user indicating which fields are invalid. 
 
 
 ***Logout Functionality Complete***
@@ -143,6 +143,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 > •	A user should be able to cancel their edit <br><br>
 
 ### Delete
+**User Story**
 •	As a logged in user, I can delete my own answer posts... so that I can remove my own content if I decide I'd like to
 
 ### Acceptance Criteria:
