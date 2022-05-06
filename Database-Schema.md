@@ -2,7 +2,7 @@
 |column name | data type | details|
 |------------|-----------|--------|
 |id | integer | not null, primary key|
-|username | string | not null|
+|username | string | not null, unique|
 |email | string	| not null, indexed, unique|
 |password | string | not null|
 |firstName | string| not null|
@@ -17,7 +17,7 @@
 |title | text | not null|
 |body | text | not null|
 |createdAt | datetime | not null |
-|vote| integer |
+|votes | integer |
 * `userId` references `users` table
 
 ## `answers`
