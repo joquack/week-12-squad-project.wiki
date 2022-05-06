@@ -26,7 +26,7 @@
 |questionId | integer | not null, foreign key|
 |body | text | not null|
 |userId | integer | not null, foreign key|
-|answerVotes | integer |
+|votes | integer |
 * `questionId` references `questions` table
 * `userId` references `users` table
 
