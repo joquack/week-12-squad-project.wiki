@@ -17,7 +17,6 @@
 |title | text | not null|
 |body | text | not null|
 |createdAt | datetime | not null |
-|votes | integer |
 * `userId` references `users` table
 
 ## `answers`
