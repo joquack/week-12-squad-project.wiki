@@ -9,6 +9,12 @@
 |lastName | string | not null|
 * index on `email, unique: true`
 
+## `tags`
+|column name | data type | details|
+|------------|-----------|--------|
+|id | integer | not null, primary key|
+|type | string | 
+
 ## `questions`
 |column name | data type | details|
 |------------|-----------|--------|
@@ -17,7 +23,9 @@
 |title | text | not null|
 |body | text | not null|
 |createdAt | datetime | not null |
+|tagId | integer | foreign key|
 * `userId` references `users` table
+* `tagId` references `tegs` table
 
 ## `answers`
 |column name | data type | details|
@@ -26,7 +34,6 @@
 |questionId | integer | not null, foreign key|
 |body | text | not null|
 |userId | integer | not null, foreign key|
-|votes | integer |
 * `questionId` references `questions` table
 * `userId` references `users` table
 
